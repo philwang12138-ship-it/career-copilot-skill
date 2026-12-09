@@ -1,0 +1,9 @@
+Career Copilot · 对话式求职助手（公开脱敏版）
+
+这是一个对话式求职助手 Skill：读招聘原文，筛出对口岗位，分清能力要求，复盘真实面试。投不投由你自己决定。
+
+从一份 JD 开始：贴上原文，请助手区分硬条件、加分和推断，并逐项给出处。
+项目决策：docs/产品定位与迭代决策记录.md
+助手规则：skill/internship-career-copilot/SKILL.md
+
+使用前先填 skill/internship-career-copilot/references/ 下的 personal-profile.md 与 experience-bank.md，说明见 README.md。
